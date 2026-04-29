@@ -57,16 +57,6 @@ The dataset contains:
 
 ---
 
-## 📸 Sample Visualizations
-
-### Top App Categories
-![Top Categories](images/top_categories.png)
-
-### Rating Distribution
-![Rating Distribution](images/rating_distribution.png)
-
----
-
 ## ▶️ How to Run
 1. Clone the repository
 2. Install required libraries:
